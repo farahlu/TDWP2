@@ -1,0 +1,692 @@
+:root{
+	--color-vino: #8e090f;
+	--color-vino-oscuro: #58060a;
+	--color-crema: #efeadc;
+	--color-crema-claro: #f6ebdf;
+	--color-blanco: #ffffff;
+	--color-negro: #000000;
+
+	--fuente-principal: 'Poppins', sans-serif;
+	--fuente-titulos: 'Radley', serif;
+}
+
+body{
+	margin: 0;
+	padding: 0;
+	font-family: var(--fuente-principal);
+	background-color: var(--color-crema);
+	color: var(--color-negro);
+}
+
+img{
+	max-width: 100%;
+	display: block;
+}
+
+section{
+	padding: 80px 0;
+}
+
+.container{
+	max-width: 1200px;
+}
+
+.header-area{
+	background-color: var(--color-vino-oscuro);
+	position: sticky;
+	top: 0;
+	z-index: 999;
+}
+
+.navbar{
+	padding: 15px 0;
+}
+
+.logo{
+	height: 78px;
+}
+
+.navbar-nav .nav-link{
+	color: var(--color-blanco) !important;
+	font-size: 14px;
+	font-weight: 500;
+	letter-spacing: 1px;
+	margin-left: 25px;
+	transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover{
+	color: var(--color-crema) !important;
+}
+
+.bag-icon i{
+	font-size: 18px;
+}
+
+
+.hero-section{
+	background-image: url("../img/banner-index.png");
+	background-size: cover;
+	background-position: 80% center;
+	background-repeat: no-repeat;
+	min-height: 650px;
+	display: flex;
+	align-items: center;
+	padding: 90px 0 110px;
+}
+
+.hero-text{
+	max-width: 390px;
+	margin-left: -25px;
+}
+
+.hero-text h1{
+	font-family: var(--fuente-titulos);
+	font-size: 64px;
+	color: var(--color-vino);
+	line-height: 1;
+	margin-bottom: 18px;
+}
+
+.hero-text h3{
+	font-family: var(--fuente-titulos);
+	font-style: italic;
+	font-size: 28px;
+	color: var(--color-vino);
+	margin-bottom: 28px;
+}
+
+.hero-text p{
+	font-size: 17px;
+	line-height: 1.9;
+	margin-bottom: 40px;
+	max-width: 390px;
+}
+
+.btn-main{
+	background-color: var(--color-vino-oscuro);
+	color: var(--color-blanco);
+	text-decoration: none;
+	padding: 18px 44px;
+	border-radius: 50px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 15px;
+	font-weight: 600;
+	border: none;
+	transition: 0.3s;
+}
+
+.btn-main:hover{
+	background-color: var(--color-vino);
+	color: var(--color-blanco);
+}
+
+.btn-main i{
+	margin-left: 10px;
+	font-size: 13px;
+}
+
+.cast-section{
+	background-image: url("../img/fondo-elenco.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	padding: 90px 0;
+}
+
+.cast-section .section-title{
+	text-align: left;
+	margin-bottom: 40px;
+}
+
+.cast-section .section-title h2{
+	font-family: var(--fuente-titulos);
+	font-size: 58px;
+	color: var(--color-blanco);
+	margin-bottom: 8px;
+	line-height: 1;
+}
+
+.cast-section .section-title p{
+	font-family: var(--fuente-titulos);
+	font-style: italic;
+	font-size: 24px;
+	color: var(--color-blanco);
+	margin: 0;
+}
+
+.cast-card{
+	background-color: var(--color-crema);
+	border-radius: 18px;
+	padding: 16px;
+	text-align: center;
+	height: 100%;
+}
+
+.cast-card img{
+	width: 100%;
+	height: 360px;
+	object-fit: cover;
+	border-radius: 12px;
+}
+
+.cast-info{
+	padding-top: 10px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+
+.cast-info h4{
+	font-family: var(--fuente-titulos);
+	font-style: italic;
+	font-size: 34px;
+	color: var(--color-vino-oscuro);
+	margin-bottom: 8px;
+	text-align: center;
+	width: 100%;
+}
+
+.cast-info span{
+	font-family: var(--fuente-titulos);
+	font-size: 22px;
+	color: var(--color-vino-oscuro);
+	text-align: center;
+	width: 100%;
+	display: block;
+}
+
+.tickets-section{
+	background-color: var(--color-crema);
+}
+
+.tickets-box{
+	background-image: url("../img/banner-cta-tacon.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	border: 2px solid var(--color-vino);
+	border-radius: 22px;
+	padding: 70px;
+	min-height: 650px;
+	display: flex;
+	align-items: center;
+}
+
+.ticket-content{
+	max-width: 430px;
+	text-align: center;
+	margin-left: 70px;
+}
+
+.ticket-logo{
+	max-width: 360px;
+
+	margin: 0 auto 30px;
+}
+
+.cinema-line{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 18px;
+	margin-bottom: 10px;
+}
+
+.cinema-line span{
+	width: 90px;
+	height: 2px;
+	background-color: var(--color-vino);
+	display: block;
+}
+
+.cinema-line h4{
+	font-family: var(--fuente-titulos);
+	font-size: 22px;
+	color: var(--color-negro);
+	margin: 0;
+}
+
+.ticket-content h2{
+	font-family: var(--fuente-principal);
+	font-size: 40px;
+	font-weight: 700;
+	color: var(--color-vino);
+	margin-bottom: 20px;
+}
+
+.ticket-content p{
+	font-family: var(--fuente-titulos);
+	font-size: 28px;
+	color: var(--color-negro);
+	margin-bottom: 6px;
+}
+
+.ticket-content h5{
+	font-family: var(--fuente-titulos);
+	font-style: italic;
+	font-size: 16px;
+	color: var(--color-vino);
+	margin-bottom: 30px;
+}
+
+.ticket-icons{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 30px;
+	margin-top: 40px;
+}
+
+.icon-box{
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	text-align: left;
+	font-family: var(--fuente-titulos);
+	font-size: 17px;
+	color: var(--color-negro);
+	line-height: 1.2;
+}
+
+.icon-box i{
+	font-size: 32px;
+	color: var(--color-vino);
+}
+
+.icon-divider{
+	width: 2px;
+	height: 52px;
+	background-color: var(--color-vino);
+}
+
+.merch-section{
+	background-color: var(--color-crema);
+	padding-top: 10px;
+}
+
+.merch-title-area{
+	background-image: url("../img/banner-coleccion.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	min-height: 260px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 45px;
+}
+
+.merch-title-area h2{
+	font-family: var(--fuente-titulos);
+	font-size: 70px;
+	color: var(--color-blanco);
+	text-align: center;
+}
+
+.merch-card{
+	text-align: center;
+}
+
+.merch-card img{
+	width: 100%;
+	height: 420px;
+	object-fit: cover;
+	border-radius: 15px;
+	margin-bottom: 18px;
+}
+
+.btn-shop{
+	background-color: var(--color-vino-oscuro);
+	color: var(--color-blanco);
+	text-decoration: none;
+	padding: 12px 28px;
+	border-radius: 50px;
+	font-size: 13px;
+	font-weight: 600;
+	display: inline-block;
+	transition: 0.3s;
+}
+
+.btn-shop:hover{
+	background-color: var(--color-vino);
+	color: var(--color-blanco);
+}
+
+.promo-banner{
+	background-image: url("../img/banner-cta-miranda.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	border-radius: 12px;
+	margin-top: 70px;
+	min-height: 220px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.banner-overlay{
+	width: 100%;
+	text-align: center;
+	padding: 45px 30px;
+}
+
+.banner-overlay p{
+	font-family: var(--fuente-titulos);
+	font-style: italic;
+	font-size: 24px;
+	color: var(--color-blanco);
+	margin-bottom: 12px;
+}
+
+.banner-overlay h3{
+	font-family: var(--fuente-principal);
+	font-size: 32px;
+	font-weight: 700;
+	color: var(--color-blanco);
+	margin-bottom: 28px;
+}
+
+.btn-banner{
+	background-color: var(--color-blanco);
+	color: var(--color-vino);
+	text-decoration: none;
+	padding: 14px 42px;
+	border-radius: 50px;
+	font-size: 14px;
+	font-weight: 700;
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	transition: 0.3s;
+}
+
+.btn-banner:hover{
+	background-color: var(--color-vino);
+	color: var(--color-blanco);
+}
+
+.vip-section{
+	background-image: url("../img/tela-formulario.png");
+	background-size: cover;
+	background-position: bottom center;
+	background-repeat: no-repeat;
+	background-color: var(--color-crema);
+	padding: 70px 0 120px;
+}
+
+.vip-title{
+	text-align: center;
+	margin-bottom: 45px;
+}
+
+.vip-title h2{
+	font-family: var(--fuente-principal);
+	font-size: 42px;
+	font-weight: 400;
+	color: var(--color-negro);
+	margin-bottom: 25px;
+}
+
+.vip-intro{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 80px;
+}
+
+.vip-intro span{
+	width: 100px;
+	height: 2px;
+	background-color: var(--color-vino);
+	display: block;
+}
+
+.vip-intro p{
+
+	font-size: 13px;
+	line-height: 1.4;
+	color: var(--color-negro);
+	margin: 0;
+	text-align: center;
+}
+
+.vip-content{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 70px;
+}
+
+.vip-form-box{
+	background-color: var(--color-vino-oscuro);
+	border-radius: 20px;
+	padding: 35px;
+	width: 380px;
+}
+
+.vip-form-box label{
+	color: var(--color-blanco);
+	font-size: 11px;
+	font-weight: 700;
+	margin-bottom: 5px;
+	display: block;
+}
+
+.vip-form-box input[type="text"],
+.vip-form-box input[type="email"]{
+	width: 100%;
+	height: 20px;
+	background: transparent;
+	border: 2px solid var(--color-blanco);
+	margin-bottom: 12px;
+	color: var(--color-blanco);
+	padding: 4px;
+}
+
+.checkbox-group label{
+	font-size: 10px;
+	font-weight: 400;
+	margin-bottom: 2px;
+}
+
+.checkbox-group input{
+	margin-right: 5px;
+}
+
+.btn-access{
+	background-color: var(--color-blanco);
+	color: var(--color-vino);
+	border: 2px solid var(--color-vino);
+	border-radius: 40px;
+	padding: 8px 35px;
+	font-size: 11px;
+	font-weight: 700;
+	display: block;
+	margin: 18px auto -50px;
+}
+
+.vip-divider{
+	width: 2px;
+	height: 190px;
+	background-color: var(--color-vino);
+}
+
+.vip-copy{
+	text-align: center;
+	max-width: 360px;
+}
+
+.vip-copy p{
+	font-family: var(--fuente-titulos);
+	font-size: 17px;
+	line-height: 1.35;
+	color: var(--color-negro);
+	margin-bottom: 30px;
+}
+
+.vip-copy h3{
+	font-family: var(--fuente-principal);
+	font-size: 24px;
+	font-weight: 700;
+	color: var(--color-vino);
+}
+
+footer{
+	background-color: var(--color-negro);
+	padding: 25px 0;
+}
+
+footer p{
+	color: var(--color-blanco);
+	font-size: 14px;
+	margin: 0;
+	text-align: center;
+}
+
+@media (max-width: 991px){
+
+.hero-section{
+	text-align: center;
+	min-height: 600px;
+	background-position: center;
+}
+
+.hero-text{
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.hero-text p{
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.hero-text h1{
+	font-size: 48px;
+}
+
+.ticket-content{
+	margin: auto;
+}
+
+.ticket-icons{
+	flex-direction: column;
+}
+
+.icon-divider{
+	width: 60px;
+	height: 2px;
+}
+
+.cast-section .section-title{
+	text-align: center;
+}
+
+.merch-title-area h2{
+	font-size: 52px;
+}
+
+.vip-content{
+	flex-direction: column;
+}
+
+.vip-divider{
+	width: 70px;
+	height: 2px;
+}
+
+}
+
+@media (max-width: 767px){
+
+section{
+	padding: 60px 0;
+}
+
+.logo{
+	height: 62px;
+}
+
+.hero-text h1{
+	font-size: 38px;
+}
+
+.hero-text h3{
+	font-size: 22px;
+}
+
+.cast-section .section-title h2{
+	font-size: 38px;
+}
+
+.cast-section .section-title p{
+	font-size: 18px;
+}
+
+.cast-card img{
+	height: 300px;
+}
+
+.ticket-logo{
+	max-width: 240px;
+}
+
+.cinema-line span{
+	width: 55px;
+}
+
+.ticket-content h2{
+	font-size: 32px;
+}
+
+.ticket-content p{
+	font-size: 22px;
+}
+
+.ticket-icons{
+	gap: 20px;
+}
+
+.icon-box{
+	font-size: 15px;
+}
+
+.merch-title-area{
+	min-height: 180px;
+}
+
+.merch-title-area h2{
+	font-size: 36px;
+}
+
+.merch-card img{
+	height: 300px;
+}
+
+.banner-overlay h3{
+	font-size: 26px;
+}
+
+.vip-title h2{
+	font-size: 32px;
+}
+
+.vip-intro{
+	gap: 20px;
+}
+
+.vip-intro span{
+	width: 50px;
+}
+
+.vip-form-box{
+	width: 100%;
+}
+
+}
